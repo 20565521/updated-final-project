@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "6b92126c229948ec00dfb79af47562ccd07f8f7753db52a66c1c74025a7bb94d",
+      "salt": "81eb623ab7c3bb379773bf96d227e849",
+      "role": "admin"
+    },
+    {
+      "username": "viewer",
+      "password_hash": "d83fcb721abbb50ee0a3b73e36a8fb190b3a41f289aaf3439fc4653ab23d40ae",
+      "salt": "5d0167c3cea4558f7b6ee0c49f52b884",
+      "role": "viewer"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "date": "2026-05-03",
+      "amount": 100.0,
+      "category": "misc",
+      "description": "",
+      "owner": "viewer"
+    },
+    {
+      "id": 2,
+      "date": "2026-05-03",
+      "amount": 100.0,
+      "category": "food",
+      "description": "mcdondalds",
+      "owner": "viewer"
+    }
+  ],
+  "general_budget": null,
+  "category_budgets": {}
+}
